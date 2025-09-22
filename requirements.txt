@@ -1,0 +1,19 @@
+# Core API framework
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# PDF processing
+pdfplumber==0.10.3
+
+# NLP and spaCy (Core dependency)
+spacy>=3.7.0
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.0/en_core_web_sm-3.7.0-py3-none-any.whl
+
+# Data validation
+pydantic
+email-validator
+
+# Essential utilities
+python-dateutil
+regex
